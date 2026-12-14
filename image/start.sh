@@ -22,6 +22,12 @@ tls {
   dns cloudflare ${CLOUDFLARE_DNS_API_TOKEN}
   resolvers 1.1.1.1
 }
+
+{
+  servers {
+    protocols h1 h2
+  }
+}
 EOL
 
       caddy fmt /etc/caddy/Caddyfile --overwrite

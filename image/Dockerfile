@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # check=skip=SecretsUsedInArgOrEnv
-ARG TAILSCALE_VERSION=v1.84.2
+ARG TAILSCALE_VERSION=v1.106.5
 
 # Build Caddy with Cloudflare DNS integration.
 FROM caddy:builder-alpine AS builder
